@@ -1,0 +1,28 @@
+ body { 
+    font-family: Arial; background: #F8EEDF; text-align: center; padding-top: 100px; }
+.btn { 
+    display: inline-block; background: #8E1616; color: white; padding: 10px 20px; 
+               margin: 10px; text-decoration: none; border-radius: 5px; }
+        
+.btn:hover { 
+    background: rgb(33, 5, 5); transition: 1s ease;}
+
+textarea {
+     width: 300px; height: 100px;}
+
+ input[type=submit] { 
+    margin-top: 10px; padding: 8px 16px; background: #8E1616; color: white; border: none; border-radius: 5px; }
+
+input[type=text] {
+     width: 40px; text-align: center; }
+    
+table { 
+    margin: auto; border-collapse: collapse; }
+
+th, td { 
+    border: 1px solid #ccc; padding: 5px 10px; }
+
+.error { 
+    color: red; font-weight: bold; }
+.success { 
+    color: green; font-weight: bold; }
